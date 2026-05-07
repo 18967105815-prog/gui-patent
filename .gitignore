@@ -1,0 +1,23 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local generated outputs
+generated/
+*.tmp
+*.bak
+*-packet.md
+*-packet.docx
+smoke*.json
+smoke*.md
+
+# PowerShell logs
+*.log
