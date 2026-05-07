@@ -78,6 +78,7 @@ gui-design-patent-cn/
 │  └─ word-template.docx
 ├─ references/
 │  ├─ cnipa-gui-rules.md
+│  ├─ company-word-template-rules.md
 │  ├─ drafting-workflow.md
 │  ├─ intake-and-output-schema.md
 │  └─ single-composite-example.md
@@ -112,7 +113,7 @@ powershell.exe -ExecutionPolicy Bypass -File .\scripts\build-case-packet.ps1 -In
 3. 把这个文件夹里的全部文件直接拖进 GitHub 仓库网页
 4. 填写一次提交说明并提交
 
-因为这台机器当前没有可用的 `git` 命令，这种“网页上传”方式最省事。
+如果仓库里已经存在自动生成的 `README.md`、`.gitignore` 或 `LICENSE`，建议先删除或改为空仓库后再上传当前项目文件。
 
 ## 注意事项
 
